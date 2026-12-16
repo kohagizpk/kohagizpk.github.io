@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kohagizpk/portfolio/main/art/readme-banner.png" alt="kohagi, página pessoal de kohagi. linux, música, jogos e o resto, artix com dinit, btw," width="100%">
+<img src="https://raw.githubusercontent.com/kohagizpk/kohagizpk.github.io/main/art/readme-banner.png" alt="kohagi, página pessoal de kohagi. linux, música, jogos e o resto, artix com dinit, btw," width="100%">
 
 <br>
 
-[site](https://kohagi.vercel.app/) · [sobre](#sobre) · [setup](#setup) · [hardware](#hardware) · [projetos](#projetos) · [o que eu mexo](#o-que-eu-mexo) · [interesses](#interesses) · [contato](#contato) · [sobre este site](#sobre-este-site)
+[site](https://kohagizpk.github.io/) · [sobre](#sobre) · [setup](#setup) · [hardware](#hardware) · [projetos](#projetos) · [o que eu mexo](#o-que-eu-mexo) · [interesses](#interesses) · [contato](#contato) · [sobre este site](#sobre-este-site)
 
 </div>
 
@@ -62,7 +62,7 @@ também jogo, ouço música, vejo filmes e alguns animes, e gosto de conversar c
 **[victoria-mangowm-dotfiles](https://github.com/kohagizpk/victoria-mangowm-dotfiles)**
 meu setup inteiro: um desktop wayland com cores tiradas do wallpaper, central de controle e instalador guiado,
 
-**[portfolio](https://github.com/kohagizpk/portfolio)**
+**[kohagizpk.github.io](https://github.com/kohagizpk/kohagizpk.github.io)**
 esta página pessoal, feita em html, css e js puros, no estilo colagem / recorte, [mais detalhes abaixo](#sobre-este-site),
 
 <br>
@@ -90,7 +90,7 @@ esta página pessoal, feita em html, css e js puros, no estilo colagem / recorte
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kohagizpk/portfolio/main/art/readme-covers.png" alt="colagem com as capas de persona 5 royal, lego marvel super heroes, attack on titan, loki do mcu, fried by fluoride e death in june" width="100%">
+<img src="https://raw.githubusercontent.com/kohagizpk/kohagizpk.github.io/main/art/readme-covers.png" alt="colagem com as capas de persona 5 royal, lego marvel super heroes, attack on titan, loki do mcu, fried by fluoride e death in june" width="100%">
 
 </div>
 
@@ -146,7 +146,7 @@ também ouço death in june, shiny nickel, vanish shawty, gezebelle gaburgably e
 
 |  |  |
 | :-- | :-- |
-| **site** | [kohagi.vercel.app](https://kohagi.vercel.app/) |
+| **site** | [kohagizpk.github.io](https://kohagizpk.github.io/) |
 | **github** | [kohagizpk](https://github.com/kohagizpk) |
 | **youtube** | [@kohagi1](https://www.youtube.com/@Kohagi1) |
 | **x / twitter** | [@kohagizpk](https://x.com/kohagizpk) |
@@ -159,7 +159,7 @@ também ouço death in june, shiny nickel, vanish shawty, gezebelle gaburgably e
 
 ## sobre este site
 
-a página pessoal que esse readme espelha, no ar em [kohagi.vercel.app](https://kohagi.vercel.app/), feita à mão, sem framework e sem etapa de build,
+a página pessoal que esse readme espelha, no ar em [kohagizpk.github.io](https://kohagizpk.github.io/), feita à mão, sem framework e sem etapa de build,
 
 **stack**
 ![html5](https://img.shields.io/badge/html5-101010?style=flat-square&logo=html5&logoColor=d77d76&labelColor=843530)
@@ -199,8 +199,8 @@ a página pessoal que esse readme espelha, no ar em [kohagi.vercel.app](https://
 **rodando localmente**
 
 ```bash
-git clone git@github.com:kohagizpk/portfolio.git
-cd portfolio
+git clone git@github.com:kohagizpk/kohagizpk.github.io.git
+cd kohagizpk.github.io
 python -m http.server 8000
 # abre http://localhost:8000
 ```
